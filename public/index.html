@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Alignbox - Chat Assignment</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button id="backBtn" class="back">←</button>
+    <div class="title">Fun Friday Group</div>
+    <div class="anon-icon">🕶️</div>
+  </header>
+
+  <main class="chat-area">
+    <div id="messages" class="messages"></div>
+  </main>
+
+  <form id="sendForm" class="composer">
+    <input id="inputMsg" autocomplete="off" placeholder="Type a message..." />
+    <button type="submit" id="sendBtn">▶</button>
+  </form>
+
+  <!-- socket.io client served automatically at /socket.io/socket.io.js -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
